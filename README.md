@@ -1,4 +1,4 @@
-# PENDUIA · Grúa puente marítima
+# Control de una grúa de dos ejes bajo ráfagas mediante LQR y una política aprendida
 
 **Proyecto final de Sistemas de Control Avanzado — Grupo 13**  
 Ingeniería Electrónica, Universidad Nacional de San Agustín de Arequipa (UNSA), 2026.
