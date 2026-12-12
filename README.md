@@ -3,7 +3,7 @@
 **Proyecto final de Sistemas de Control Avanzado — Grupo 13**  
 Ingeniería Electrónica, Universidad Nacional de San Agustín de Arequipa (UNSA), 2026.
 
-**Integrantes:** Yuri Samuel Alca Mamani, Ricardo Alexander Zela Furo y Carlos Fernando Ticoan Naventa.  
+**Integrantes:** Yuri Samuel Alca Mamani, Ricardo Alexander Zela Furo y Carlos Fernando Ticona Naventa.  
 **Docente:** Juan Carlos Cutipa Luque.
 
 Simulación de una grúa de dos ejes con carga suspendida bajo perturbaciones de viento. El modelo dinámico no lineal se obtiene mediante Euler–Lagrange. Un regulador LQR proporciona la orden nominal y el respaldo; una política aprendida por tandas mediante *rollout* y regresión regularizada ajusta las órdenes del puente y del carro. Un filtro de Kalman extendido (EKF) estima los ocho estados. El supervisor y el modelo de variador y frenos aplican las restricciones del accionamiento.
