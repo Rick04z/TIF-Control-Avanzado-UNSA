@@ -80,13 +80,13 @@ Los resultados propios corresponden a simulación, no a ensayos físicos ni a un
 
 ## Referencias
 
-Bibliografía del informe IEEE actualizado, en su orden de citación:
+Bibliografía del informe IEEE definitivo entregado, con su numeración original:
 
 1. E. M. Abdel-Rahman, A. H. Nayfeh y Z. N. Masoud, “Dynamics and Control of Cranes: A Review,” *Journal of Vibration and Control*, vol. 9, n.º 7, pp. 863–908, 2003. [DOI](https://doi.org/10.1177/1077546303009007007).
 2. D. Bertsekas, “Multiagent Reinforcement Learning: Rollout and Policy Iteration,” *IEEE/CAA Journal of Automatica Sinica*, vol. 8, n.º 2, pp. 249–272, 2021. [DOI](https://doi.org/10.1109/JAS.2021.1003814).
-3. Proyecto PENDUIA, “Código MATLAB/Simulink y registros de simulación,” paquete PENDUIA-TIF, 2026. [Repositorio](https://github.com/Rick04z/TIF-Control-Avanzado-UNSA).
-4. B. D. O. Anderson y J. B. Moore, *Optimal Control: Linear Quadratic Methods*. Prentice Hall, 1990.
-5. D. Simon, *Optimal State Estimation: Kalman, H∞, and Nonlinear Approaches*. Wiley, 2006. [DOI](https://doi.org/10.1002/0470045345).
+3. MathWorks, “dlqr,” Control System Toolbox, documentación en línea. Consultado: 11 dic. 2026. [Documentación](https://www.mathworks.com/help/control/ref/lti.dlqr.html).
+4. G. Welch y G. Bishop, “An Introduction to the Kalman Filter,” University of North Carolina, TR 95-041, actualización: 24 jul. 2006. [Texto completo](https://homepages.inf.ed.ac.uk/rbf/CVonline/LOCAL_COPIES/WELCH/kalman.html).
+5. Proyecto PENDUIA, “Código MATLAB/Simulink y registros de simulación,” paquete PENDUIA-TIF, 2026. `Codigo/`, `entrenar_politica.m`, `repetir_banco.m`, `reproducir_anexos.m` y `Anexos/datos_y_figura.zip`. Material del proyecto. [Paquete del proyecto](./PENDUIA-TIF.zip).
 6. V. A. Suvorov, M. R. Bahrami, E. E. Akchurin, I. A. Chukalkin, S. A. Ermakov y S. A. Kan, “Anti sway tuned control of gantry cranes,” *SN Applied Sciences*, vol. 3, art. 729, 2021. [DOI](https://doi.org/10.1007/s42452-021-04719-w).
 7. Y.-S. Kim, K.-S. Hong y S.-K. Sul, “Anti-Sway Control of Container Cranes: Inclinometer, Observer, and State Feedback,” *International Journal of Control, Automation, and Systems*, vol. 2, n.º 4, pp. 435–449, dic. 2004.
-8. A. M. Abdullahi, Z. Mohamed, H. Selamat, H. R. Pota, M. S. Zainal Abidin y S. M. Fasih, “Efficient control of a 3D overhead crane with simultaneous payload hoisting and wind disturbance: design, simulation and experiment,” *Mechanical Systems and Signal Processing*, vol. 145, art. 106893, 2020. [DOI](https://doi.org/10.1016/j.ymssp.2020.106893).
+8. R. Nishimoto y R. Kikuuwe, “Position-Commanding Anti-Sway Controller for 2-D Overhead Cranes Under Velocity and Acceleration Constraints,” *IEEE Access*, vol. 11, pp. 35069–35079, 2023. [DOI](https://doi.org/10.1109/ACCESS.2023.3265586).
